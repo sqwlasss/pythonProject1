@@ -5,6 +5,16 @@ My first Python programs: an ATM, a bank and library simulator, a calculator, pr
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Status](https://img.shields.io/badge/status-early%20learning%20project-lightgrey?style=flat-square)
 
+## Demo
+
+Real captured output of `atm2.py`, `calculatior.py` and `primenb.py`. Inputs were typed by a script into a pseudo-terminal; the video is rendered from that captured output (not a live screen recording).
+
+[![Terminal demo](docs/media/demo.gif)](docs/media/demo.mp4)
+
+![ATM](docs/media/atm2.png)
+![Calculator](docs/media/calculator.png)
+![Primes](docs/media/primes.png)
+
 ## What it is
 
 This is a practice repo, started when I first learned Python (the original README said "this is my first experience using python, so i decided to write a code for an ATM"). Nothing here is production code. The scripts are small, console-only, and contain bugs that I describe honestly below.
@@ -73,13 +83,3 @@ python calculatior.py
 python primenb.py
 python biblio.py
 ```
-
-## Demo
-
-Real captured output of `atm2.py`, `calculatior.py` and `primenb.py`. Inputs were typed by a script into a pseudo-terminal; the video is rendered from that captured output (not a live screen recording).
-
-[![Terminal demo](docs/media/demo.gif)](docs/media/demo.mp4)
-
-![ATM](docs/media/atm2.png)
-![Calculator](docs/media/calculator.png)
-![Primes](docs/media/primes.png)
